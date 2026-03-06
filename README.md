@@ -10,6 +10,16 @@ aprendizaje guiada**, donde se fueron resolviendo problemas reales paso a paso.
 
 ---
 
+
+## Probar el Juego (enlace directo)
+
+👉👉👉 **[JUGAR / PROBAR Solitario Personalizado](https://jotaefepece.github.io/VIU-Solitario-v2-Frontend/solitario.html)** 👈👈👈
+
+(Se abre directamente el juego / experiencia)
+
+---
+
+
 ## ¿Qué es este solitario?
 
 Un solitario clásico… **pero no tan clásico**.
